@@ -1,0 +1,71 @@
+{
+  "name": "safetyof",
+  "description": "Safety monitoring dashboard for deploying enterprises.",
+  "url": "https://safetyof.ai",
+  "version": "0.1.0",
+  "provider": {
+    "organization": "CSOAI-ORG",
+    "url": "https://csoai.org"
+  },
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": true
+  },
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text",
+    "json"
+  ],
+  "skills": [
+    {
+      "id": "care-membrane-mcp",
+      "name": "care-membrane-mcp",
+      "description": "Tool: care-membrane-mcp (part of safetyof.ai hive L5)"
+    },
+    {
+      "id": "ai-incident-reporting-mcp",
+      "name": "ai-incident-reporting-mcp",
+      "description": "Tool: ai-incident-reporting-mcp (part of safetyof.ai hive L5)"
+    },
+    {
+      "id": "deepfake-detector-mcp",
+      "name": "deepfake-detector-mcp",
+      "description": "Tool: deepfake-detector-mcp (part of safetyof.ai hive L5)"
+    },
+    {
+      "id": "a2a-mesh",
+      "name": "Cross-hive A2A call",
+      "description": "Can call other MEOK hives via A2A (with user consent)"
+    },
+    {
+      "id": "memoria-commit",
+      "name": "Versioned memory commit",
+      "description": "Commits to memoria namespace 'safetyof'"
+    }
+  ],
+  "securitySchemes": {
+    "oauth2": {
+      "type": "oauth2",
+      "flows": {
+        "authorizationCode": {
+          "authorizationUrl": "https://safetyof.ai/oauth/authorize",
+          "tokenUrl": "https://safetyof.ai/oauth/token",
+          "scopes": {
+            "read": "Read hive state",
+            "write": "Invoke tools (x402-metered)",
+            "audit": "Read audit trail"
+          }
+        }
+      }
+    }
+  },
+  "x402Pricing": {
+    "enabled": true,
+    "currency": "USD",
+    "amount": "0.40",
+    "freeCallsPerIPPerDay": "1"
+  }
+}
