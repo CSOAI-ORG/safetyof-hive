@@ -1,0 +1,22 @@
+{
+  "acpVersion": "0.1",
+  "agent": {
+    "name": "safetyof",
+    "description": "Safety monitoring dashboard for deploying enterprises.",
+    "version": "0.1.0",
+    "provider": "CSOAI-ORG",
+    "interfaces": [
+      {
+        "type": "a2a",
+        "url": "https://safetyof.ai"
+      }
+    ],
+    "capabilities": [
+      "care-membrane-mcp",
+      "ai-incident-reporting-mcp",
+      "deepfake-detector-mcp",
+      "a2a-mesh",
+      "memoria-commit"
+    ]
+  }
+}
