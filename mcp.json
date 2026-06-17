@@ -1,0 +1,14 @@
+{
+  "name": "safetyof.ai",
+  "title": "Safety of AI — Alignment & Assurance",
+  "description": "Dedicated to AI safety research, red-teaming, and alignment assurance for all MEOK member systems.",
+  "cluster": "TRUST-GOVERNANCE",
+  "servers": [
+        { "id": "alignment-mcp.sov3.meok.ai", "url": "https://alignment-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "red-team-mcp.sov3.meok.ai", "url": "https://red-team-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "assurance-mcp.sov3.meok.ai", "url": "https://assurance-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" }
+  ],
+  "registrar": "https://mcp-registry.sov3.meok.ai/register",
+  "protocol": "https://openMCP.ai/protocol",
+  "$schema": "https://openMCP.ai/schemas/mcp-server-list.json"
+}
