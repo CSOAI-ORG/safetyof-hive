@@ -45,7 +45,7 @@ Per L6 (hermes.yml), this hive will only call MCPs from:
 
 ## Revenue
 
-Landing page pointing at csoai.org suite.
+Landing page pointing at csoai.org suite. Per-call x402 re-priced $0.40→$5.00 (safety monitoring = high-value enterprise; [[meok-deep-audit-2026-06-08]] P1-2).
 
 ## Related
 

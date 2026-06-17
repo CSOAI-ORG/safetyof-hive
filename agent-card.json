@@ -65,7 +65,7 @@
   "x402Pricing": {
     "enabled": true,
     "currency": "USD",
-    "amount": "0.40",
+    "amount": "5.00",
     "freeCallsPerIPPerDay": "1"
   }
 }
